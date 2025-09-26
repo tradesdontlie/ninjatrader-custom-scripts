@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(curl:*)",
+      "Bash(where msbuild)",
+      "Bash(dotnet build:*)",
+      "Bash(\"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\MSBuild\\Current\\Bin\\amd64\\MSBuild.exe\" \"C:\\Users\\babco\\OneDrive\\Documents\\NinjaTrader 8\\bin\\Custom\\NinjaTrader.Custom.csproj\" /p:Configuration=Release /v:minimal)",
+      "Bash(\"C:\\Program Files (x86)\\Microsoft Visual Studio\\Installer\\vswhere.exe\" -latest -products * -requires Microsoft.VisualStudio.Workload.ManagedDesktop)",
+      "Bash(ndp48-devpack-enu.exe:*)",
+      "Bash(robocopy:*)",
+      "WebSearch"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
